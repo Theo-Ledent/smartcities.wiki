@@ -10,3 +10,4 @@ Welcome to the smartcities wiki!
 ![interruption](https://github.com/Theo-Ledent/smartcities/assets/150011544/2eaa56ac-1c97-4237-bea3-37be5739be63)
 ![partie 1 boucle](https://github.com/Theo-Ledent/smartcities/assets/150011544/11a7d9d2-5a6d-4052-a010-9c235332263e)
 ![boucle partie 2 et 3](https://github.com/Theo-Ledent/smartcities/assets/150011544/fd35e505-1a5e-464c-a8cc-b76d3b952267)
+![bonus 2](https://github.com/Theo-Ledent/smartcities/assets/150011544/8ebdb9d2-e569-4ac5-9c80-e978f3e04c22)
